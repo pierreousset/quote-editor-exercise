@@ -1,0 +1,4 @@
+*.json
+/build
+/dist
+README.md
